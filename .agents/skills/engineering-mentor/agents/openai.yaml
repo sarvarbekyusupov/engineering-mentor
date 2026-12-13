@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering Mentor"
+  short_description: "Learn from real tickets, hints and spaced review"
+  default_prompt: "Use $engineering-mentor to help me reason through this ticket before I code."
