@@ -1,5 +1,7 @@
 # Engineering Mentor
 
+[English guide](README.en.md)
+
 Ticketni tahlil qilish, kodni mustaqil yozish va bilimni keyinroq tekshirish uchun bitta skill. Barcha rejimlarda o‘zbekcha yoki inglizcha yozish mumkin.
 
 ## Boshlash
@@ -59,3 +61,5 @@ Ish joyingizda qayd saqlash qoidalarini tekshiring. Maxfiy ma’lumotlarni kirit
 Bir loyihada takroriy nusxalar ko‘rinmasligi uchun odatda global yoki loyihaga xos o‘rnatishdan bittasini tanlang. Global nusxalar `~/.agents/skills/engineering-mentor`, `~/.claude/skills/engineering-mentor` va `~/.gemini/config/skills/engineering-mentor` papkalarida bo‘ladi. Olib tashlash kerak bo‘lsa, faqat kerakli dasturdagi shu papkani boshqa joyga ko‘chiring. Eski nusxa o‘zgartirilgan bo‘lsa, avval uni saqlang. Yangilash uchun undan keyin o‘rnatgichni yana ishga tushiring.
 
 [Codex hujjatlari](https://developers.openai.com/codex/skills/) · [Claude Code hujjatlari](https://code.claude.com/docs/en/skills) · [Antigravity hujjatlari](https://antigravity.google/docs/skills/)
+
+[Explore all four agent skills · Barcha skilllar](https://github.com/sarvarbekyusupov/agent-skills)
